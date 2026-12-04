@@ -85,3 +85,5 @@ Project Management · Product Management · Team Management · Vendor Management
 Email: [diamonds.open@gmail.com](mailto:diamonds.open@gmail.com)
 
 *(Email is the preferred contact — phone and messengers are shared on request.)*
+
+Profile index in Russian: [github.com/nick-goncharov/nick-goncharov](https://github.com/nick-goncharov/nick-goncharov)
