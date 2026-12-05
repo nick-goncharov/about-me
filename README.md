@@ -6,7 +6,7 @@ Saint Petersburg, Russia · Remote since 2020 · Open to remote roles worldwide
 
 ## Resume
 
-**Full resume in Russian: [github.com/nick-goncharov/nick-goncharov](https://github.com/nick-goncharov/nick-goncharov)** — experience, key projects and figures, skills, education.
+**Full resume in Russian: [github.com/nick-goncharov/resume-ru](https://github.com/nick-goncharov/resume-ru)** — experience, key projects and figures, skills, education.
 
 ## Portfolio on GitHub
 
